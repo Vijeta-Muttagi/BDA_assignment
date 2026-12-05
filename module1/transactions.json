@@ -1,0 +1,20 @@
+[
+  {
+    "transaction_id": 101,
+    "customer_id": 1,
+    "product": "Laptop",
+    "amount": 55000
+  },
+  {
+    "transaction_id": 102,
+    "customer_id": 2,
+    "product": "Phone",
+    "amount": 25000
+  },
+  {
+    "transaction_id": 103,
+    "customer_id": 3,
+    "product": "Headphones",
+    "amount": 3000
+  }
+]

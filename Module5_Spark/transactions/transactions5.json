@@ -1,0 +1,3 @@
+{"transaction_id":"T201","card_id":"C010","amount":85000.0,"city":"Bengaluru","timestamp":"2026-11-03T11:10:00"}
+{"transaction_id":"T202","card_id":"C010","amount":90000.0,"city":"Mumbai","timestamp":"2026-11-03T11:12:00"}
+{"transaction_id":"T203","card_id":"C011","amount":500.0,"city":"Mysuru","timestamp":"2026-11-03T11:13:00"}

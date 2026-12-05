@@ -1,0 +1,8 @@
+Product: Laptop
+Review: Excellent performance and battery life.
+
+Product: Phone
+Review: Good camera, but battery drains quickly.
+
+Product: Headphones
+Review: Comfortable and good sound quality.

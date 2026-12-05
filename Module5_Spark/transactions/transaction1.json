@@ -1,0 +1,3 @@
+{"transaction_id": "T001", "amount": 1500, "is_fraud": false}
+{"transaction_id": "T002", "amount": 95000, "is_fraud": true}
+{"transaction_id": "T003", "amount": 2500, "is_fraud": false}

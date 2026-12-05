@@ -1,0 +1,7 @@
+U101,Login,10
+U102,Payment,25
+U103,Login,15
+U101,Payment,30
+U104,Transfer,20
+U102,Payment,15
+U105,Transfer,0
